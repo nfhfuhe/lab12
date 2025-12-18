@@ -1,0 +1,17 @@
+<table border="1">
+        <tr>
+            <td>Место</td>
+            <td>Имя клиента</td>
+            <td>Всего потрачено руб</td>
+        </tr>
+    </thead>
+    <tbody>
+        {% for user in topUsers %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ user.userName }}</td>
+                <td>{{ user.totalSpent}}</td>
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>

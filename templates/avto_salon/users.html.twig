@@ -1,0 +1,14 @@
+<table border="1px">
+        <tr>
+            <td>Имя пользователя</td>
+            <td>Количество заказов</td>
+        </tr>
+    <tbody>
+        {% for user in users %}
+            <tr>
+                <td>{{ user.Name }}</td>
+                <td>{{ user.orderCount }}</td>
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>

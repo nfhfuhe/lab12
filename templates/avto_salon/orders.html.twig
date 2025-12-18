@@ -1,0 +1,16 @@
+<table border="1px">
+        <tr>
+            <td>Покупатель</td>
+            <td>Номер заказа</td>
+            <td>Сумма заказа</td>
+        </tr>
+    <tbody>
+        {% for order in orders %}
+            <tr>
+                <td>{{ order.userName }}</td>
+                <td>{{ order.orderId }}</td>
+                <td>{{ order.orderPrice}} руб.</td>
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>
